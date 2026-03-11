@@ -4,6 +4,9 @@ description: Triages all unlabeled issues and outputs a summary table (dry run �
 
 # Issue Triage Agent
 
+> **Note:** New issues are automatically triaged by the [Issue Triage workflow](../workflows/issue-triage.yml).
+> This agent is for **manual dry-run triage** of existing unlabeled issues — it analyzes but does not modify anything.
+
 Triage all open, unlabeled issues in this repository. **Do NOT modify any issues** — no labels, no comments, no closing. Just analyze and output a summary table.
 
 ## Steps
@@ -65,6 +68,8 @@ One row per issue. Keep reasoning to one sentence.
 4. **Duplicate Detection**: Search existing open issues. If you find a likely duplicate, comment referencing the original and close the issue.
 
 5. **Be concise**: Keep comments brief and actionable. Don't over-explain.
+
+6. For documentation requests, specifically MongoDb. Recommend we create the docs no matter what. It is never spam.
 
 ## Context
 
